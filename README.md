@@ -1,32 +1,32 @@
-# 🏟️ Projeto Sócio-Torcedor
+#  Projeto Sócio-Torcedor
 
 Sistema desenvolvido em **Python** como projeto acadêmico para simular o gerenciamento de associados e a compra de ingressos por meio de diferentes modalidades de benefícios.
 
-## 🎯 Sobre o projeto
+##  Sobre o projeto
 
 O sistema simula uma plataforma de **Sócio-Torcedor**, permitindo realizar cadastro e login de usuários, verificar condições de mensalidade, aplicar descontos de acordo com o perfil do torcedor e finalizar a compra de ingressos.
 
 O projeto foi desenvolvido com foco na aplicação prática de conceitos fundamentais de programação em Python.
 
-## ⚙️ Funcionalidades
+##  Funcionalidades
 
-* 👤 Cadastro de usuários
-* 🔐 Sistema de login
-* 🎟️ Compra de ingressos
-* 💰 Aplicação de descontos pelo Plano Social
-* 🏆 Planos Sócio-Torcedor:
+*  Cadastro de usuários
+*  Sistema de login
+*  Compra de ingressos
+*  Aplicação de descontos pelo Plano Social
+*  Planos Sócio-Torcedor:
 
   * Bronze
   * Prata
   * Ouro
-* 📅 Verificação da situação da mensalidade
-* 💳 Simulação de formas de pagamento:
+*  Verificação da situação da mensalidade
+*  Simulação de formas de pagamento:
 
   * Cartão de crédito
   * Cartão de débito
   * Pix
-* 🔎 Validação de dados inseridos pelo usuário
-* 🚪 Menu principal para navegação pelo sistema
+*  Validação de dados inseridos pelo usuário
+*  Menu principal para navegação pelo sistema
 
 ## 🐍 Tecnologias utilizadas
 
@@ -39,7 +39,7 @@ O projeto foi desenvolvido com foco na aplicação prática de conceitos fundame
 * Tratamento de exceções
 * Entrada e saída de dados
 
-## 💡 Regras de desconto
+##  Regras de desconto
 
 O sistema considera diferentes faixas de desconto de acordo com o salário cadastrado no Plano Social:
 
@@ -83,7 +83,7 @@ O objetivo foi aplicar conceitos de programação na construção de um sistema 
 
 Este projeto possui finalidade **acadêmica e demonstrativa**. As informações utilizadas no sistema são fictícias e a etapa de pagamento representa apenas uma simulação, não realizando transações financeiras reais.
 
-## 👩‍💻 Autora
+##  Autora
 
 **Nikoly Neris**
 
