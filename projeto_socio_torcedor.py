@@ -5,7 +5,7 @@ usuarios = [
         "nome": "administrador",
         "user": 123,
         "idade": 20,
-        "senha": "123",
+        "senha": "senha_teste",
         "mensalidade": True, 
         "salario": 2000,
         "plano social": 0, 
